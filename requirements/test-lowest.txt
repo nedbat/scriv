@@ -46,7 +46,7 @@ parso==0.8.7
     # via jedi
 platformdirs==4.12.4 ; python_full_version < '3.11'
     # via pylint
-platformdirs==4.14.8 ; python_full_version >= '3.11'
+platformdirs==4.14.9 ; python_full_version >= '3.11'
     # via pylint
 pluggy==1.7.0
     # via pytest
@@ -60,8 +60,9 @@ pylint==4.1.4
     # via pylint-pytest
 pylint-pytest==1.1.9.post1
     # via -r requirements/test.in
-pytest==9.2.0
+pytest==9.1.1
     # via
+    #   -c requirements/constraints.in
     #   -r requirements/test.in
     #   pylint-pytest
     #   pytest-mock

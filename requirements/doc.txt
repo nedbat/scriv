@@ -113,7 +113,7 @@ platformdirs==4.12.4 ; python_full_version < '3.11'
     # via
     #   -r requirements/test.txt
     #   pylint
-platformdirs==4.14.8 ; python_full_version >= '3.11'
+platformdirs==4.14.9 ; python_full_version >= '3.11'
     # via
     #   -r requirements/test.txt
     #   pylint
@@ -136,8 +136,9 @@ pylint==4.1.4
     #   pylint-pytest
 pylint-pytest==1.1.9.post1
     # via -r requirements/test.txt
-pytest==9.2.0
+pytest==9.1.1
     # via
+    #   -c requirements/constraints.in
     #   -r requirements/test.txt
     #   pylint-pytest
     #   pytest-mock

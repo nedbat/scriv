@@ -11,3 +11,6 @@
 # I don't understand why uv wouldn't upgrade to the latest theme, but putting
 # this constraint makes it work with no complaints.
 sphinx-rtd-theme>3.0.0
+
+# https://github.com/pylint-dev/pylint-pytest/issues/163
+pytest<9.2.0

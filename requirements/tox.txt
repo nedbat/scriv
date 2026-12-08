@@ -13,7 +13,7 @@ filelock==4.1.0 ; python_full_version < '3.11'
     #   python-discovery
     #   tox
     #   virtualenv
-filelock==4.3.1 ; python_full_version >= '3.11'
+filelock==4.3.2 ; python_full_version >= '3.11'
     # via
     #   python-discovery
     #   tox
@@ -28,7 +28,7 @@ platformdirs==4.12.4 ; python_full_version < '3.11'
     # via
     #   tox
     #   virtualenv
-platformdirs==4.14.8 ; python_full_version >= '3.11'
+platformdirs==4.14.9 ; python_full_version >= '3.11'
     # via
     #   tox
     #   virtualenv
@@ -38,7 +38,7 @@ pyproject-api==1.11.4 ; python_full_version < '3.11'
     # via tox
 pyproject-api==1.12.6 ; python_full_version >= '3.11'
     # via tox
-python-discovery==1.9.7
+python-discovery==1.9.8
     # via
     #   tox
     #   virtualenv
@@ -53,17 +53,17 @@ tox==4.65.0 ; python_full_version < '3.11'
     # via
     #   -r requirements/tox.in
     #   tox-uv-bare
-tox==4.67.16 ; python_full_version >= '3.11'
+tox==4.67.17 ; python_full_version >= '3.11'
     # via
     #   -r requirements/tox.in
     #   tox-uv-bare
 tox-uv==1.36.1 ; python_full_version < '3.11'
     # via -r requirements/tox.in
-tox-uv==1.37.9 ; python_full_version >= '3.11'
+tox-uv==1.37.10 ; python_full_version >= '3.11'
     # via -r requirements/tox.in
 tox-uv-bare==1.36.1 ; python_full_version < '3.11'
     # via tox-uv
-tox-uv-bare==1.37.9 ; python_full_version >= '3.11'
+tox-uv-bare==1.37.10 ; python_full_version >= '3.11'
     # via tox-uv
 typing-extensions==4.16.0 ; python_full_version < '3.13'
     # via
@@ -71,5 +71,5 @@ typing-extensions==4.16.0 ; python_full_version < '3.13'
     #   virtualenv
 uv==0.13.10
     # via tox-uv
-virtualenv==21.15.13
+virtualenv==21.15.14
     # via tox

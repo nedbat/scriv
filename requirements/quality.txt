@@ -197,7 +197,7 @@ platformdirs==4.12.4 ; python_full_version < '3.11'
     #   -r requirements/doc.txt
     #   -r requirements/test.txt
     #   pylint
-platformdirs==4.14.8 ; python_full_version >= '3.11'
+platformdirs==4.14.9 ; python_full_version >= '3.11'
     # via
     #   -r requirements/doc.txt
     #   -r requirements/test.txt
@@ -241,8 +241,9 @@ pylint-pytest==1.1.9.post1
     #   -r requirements/test.txt
 pyproject-hooks==1.3.3
     # via build
-pytest==9.2.0
+pytest==9.1.1
     # via
+    #   -c requirements/constraints.in
     #   -r requirements/doc.txt
     #   -r requirements/test.txt
     #   pylint-pytest

@@ -104,7 +104,7 @@ filelock==4.1.0 ; python_full_version < '3.11'
     #   python-discovery
     #   tox
     #   virtualenv
-filelock==4.3.1 ; python_full_version >= '3.11'
+filelock==4.3.2 ; python_full_version >= '3.11'
     # via
     #   -r requirements/tox.txt
     #   python-discovery
@@ -244,7 +244,7 @@ platformdirs==4.12.4 ; python_full_version < '3.11'
     #   pylint
     #   tox
     #   virtualenv
-platformdirs==4.14.8 ; python_full_version >= '3.11'
+platformdirs==4.14.9 ; python_full_version >= '3.11'
     # via
     #   -r requirements/quality.txt
     #   -r requirements/tox.txt
@@ -298,8 +298,9 @@ pyproject-hooks==1.3.3
     # via
     #   -r requirements/quality.txt
     #   build
-pytest==9.2.0
+pytest==9.1.1
     # via
+    #   -c requirements/constraints.in
     #   -r requirements/quality.txt
     #   pylint-pytest
     #   pytest-mock
@@ -313,7 +314,7 @@ python-dateutil==4.0.0 ; python_full_version >= '3.11'
     # via
     #   -r requirements/quality.txt
     #   freezegun
-python-discovery==1.9.7
+python-discovery==1.9.8
     # via
     #   -r requirements/tox.txt
     #   tox
@@ -464,19 +465,19 @@ tox==4.65.0 ; python_full_version < '3.11'
     # via
     #   -r requirements/tox.txt
     #   tox-uv-bare
-tox==4.67.16 ; python_full_version >= '3.11'
+tox==4.67.17 ; python_full_version >= '3.11'
     # via
     #   -r requirements/tox.txt
     #   tox-uv-bare
 tox-uv==1.36.1 ; python_full_version < '3.11'
     # via -r requirements/tox.txt
-tox-uv==1.37.9 ; python_full_version >= '3.11'
+tox-uv==1.37.10 ; python_full_version >= '3.11'
     # via -r requirements/tox.txt
 tox-uv-bare==1.36.1 ; python_full_version < '3.11'
     # via
     #   -r requirements/tox.txt
     #   tox-uv
-tox-uv-bare==1.37.9 ; python_full_version >= '3.11'
+tox-uv-bare==1.37.10 ; python_full_version >= '3.11'
     # via
     #   -r requirements/tox.txt
     #   tox-uv
@@ -532,7 +533,7 @@ uv==0.13.10
     # via
     #   -r requirements/tox.txt
     #   tox-uv
-virtualenv==21.15.13
+virtualenv==21.15.14
     # via
     #   -r requirements/tox.txt
     #   tox
