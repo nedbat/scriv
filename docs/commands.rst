@@ -231,6 +231,11 @@ hand-edited changelog file that wasn't created with scriv.
 
 For writing to GitHub, you need a GitHub personal access token, either stored
 in your .netrc file, or in the GITHUB_TOKEN environment variable.
+A fine-grained personal access token should have access to the target
+repository with **Contents: write** permission for creating and updating
+releases. See the `GitHub REST API release documentation
+<https://docs.github.com/en/rest/releases/releases>`__ for cases that require
+additional permissions.
 
 By default, full releases are published. The ``--draft`` option specifies that
 a draft release should be created instead, allowing the published release notes
