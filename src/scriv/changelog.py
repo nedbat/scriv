@@ -30,11 +30,11 @@ class Fragment:
 
     def write(self) -> None:
         """Write the content to the file."""
-        self.path.write_text(self.content)
+        self.path.write_text(self.content, encoding="utf-8")
 
     def read(self) -> None:
         """Read the content of the fragment."""
-        self.content = self.path.read_text()
+        self.content = self.path.read_text(encoding="utf-8")
 
 
 @attr.s
