@@ -4,7 +4,7 @@ from textwrap import dedent
 
 import pytest
 
-from scriv.changelog import Changelog
+from scriv.changelog import Changelog, Fragment
 from scriv.config import Config
 
 A = dedent("""\
@@ -79,3 +79,18 @@ def test_round_trip(text, temp_dir):
     assert changelog.entries() == BODY_SECTIONS
     changelog.write()
     assert path.read_text() == text
+
+
+def test_fragment_read_utf8(temp_dir):
+    path = temp_dir / "change.rst"
+    path.write_bytes("- Fixed café ☕".encode("utf-8"))
+    fragment = Fragment(path)
+    fragment.read()
+    assert fragment.content == "- Fixed café ☕"
+
+
+def test_fragment_write_utf8(temp_dir):
+    path = temp_dir / "change.rst"
+    fragment = Fragment(path, content="- Fixed café ☕")
+    fragment.write()
+    assert path.read_bytes() == "- Fixed café ☕".encode("utf-8")
